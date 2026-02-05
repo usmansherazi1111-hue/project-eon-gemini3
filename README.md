@@ -44,4 +44,4 @@ This project leverages the cutting-edge capabilities of the **Gemini 3** ecosyst
 
 1. **Clone the repo:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/project-eon.git](https://github.com/YOUR_USERNAME/project-eon.git)
+   git clone [https://github.com/YOUR_USERNAME/project-eon.git](https://github.com/usmansherazi1111-hue/project-eon.git)
